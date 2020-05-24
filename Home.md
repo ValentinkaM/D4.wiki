@@ -5,12 +5,6 @@ This is the project wiki for Team D4 in Phil Duncan's class ISIT 322. Its modera
 ## Navigation
 
 ### Project Documents
-* Team Charter
+* [Team Charter](https://github.com/ValentinkaM/D4/wiki/Team-Charter)
 * SRS / SDLC
-
-### Status Reports
-* Week One
-* Week Two
-* Week Three
-* Week Four
 
