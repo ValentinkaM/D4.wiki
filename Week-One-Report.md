@@ -35,7 +35,7 @@
 | 5  | Activity Flow      | 5/23 | Adel           | Jade, Tammie, Valentina |
 | 6  | Test Plan          | 5/24 | Adel           | Jade, Tammie, Valentina |
 | 7  | User Stories       | 5/24 | Valentina      | Jade, Tammie, Adel      |
-| 8  | List of Steps      | 5/23 | Jae            | Tammie, Valentina       |
+| 8  | List of Steps      | 5/23 | Jade            | Tammie, Valentina       |
 | 9  | Assumptions        | 5/23 | Tammie         | Jade, Valentina         |
 | 10 | Requirements       | 5/23 | Tammie         | Jade, Valentina         |
 | 11 | Wiki Updates       | 5/24 | Jade           | Tammie, Valentina, Adel |
