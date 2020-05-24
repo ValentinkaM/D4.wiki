@@ -3,7 +3,7 @@
 | **Team Members**   | Adel Useni, Jade Kelly, Tammie Turpen, Valentina Machalina                                              |
 | **Date Established** | 05/19/2020                                                                                              |
 | **Project Title**    | To Be Determined                                                                                        |
-| **Lead Contact**     | Rotates by Week [See Team Leadership] |
+| **Lead Contact**     | Rotates by Week [[See Team Leadership](https://github.com/ValentinkaM/D4/wiki/Team-Charter#team-leadership)] |
 
 ***
 ## Project Statement, Scope and Scale 
