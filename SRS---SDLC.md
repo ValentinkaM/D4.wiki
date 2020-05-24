@@ -54,17 +54,53 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 * Service stored in Google Cloud? 
 
 ### User Stories
-[Waiting for finalized/approved list]
+* As a user I want to enter valid information such as weight, age, height, and profile picture so I can store this information.
+* As a user I want to record my steps (using GPS sensor), so the app can keep track of this information. 
+* As a user I want my steps traveled to be used to calculate the calories burned, so they can be counted toward my target calorie burn.
+* As a user I want to be able to review my progress, so I want the application to make a service call to store my data. 
+* As a user I want to create a cheat food goal which I may attain through by burning calories. 
+* As a user I want to receive information on the types of food the calories I burned could be equated to so I can use this information to allow myself to access some treats. 
+* As a user I want all my daily information on the steps and calories to be stored, so I can have access to it later if needed.
 #### Out of scope:
+* As a user I want to register and authenticate my account, so I can use this app. 
+* As a registered user I want to change my password, so I can keep my account secured (I am not sure about this one, since we didn’t discuss the way user will be registered to our app). 
+* As a user, I want to be able to update my user data at any time.  
 
 ### Use Case Scenarios
-[Diagram here]
+![Use Case Scenario Diagram](https://i.ibb.co/vjCwLzK/usecase-diagram.jpg)
 
 ### List of Steps
 [Waiting for finalized/approved list]
+1. Launch the app. 
+   1. Establish connection to GPS / Accelerometer sensor to run in the background even when app is not in use. 
+   2. Interface
+      1. Launch screen
+	  2. User profile
+	     1. Form fields for name, height, weight, age.
+		 2. A place for a profile picture, which has a default image until one is selected by the user.
+		 3. Establish connection to cheat foods database. 
+		 4. Input target cheat food goal, which determines target calorie burn.
+	  3. User progress tracking screen, which refreshes upon opening to show any new progress, including updates to increased steps or burned calories.
+	     1. Steps walked 
+		 2. Calories burned 
+		 3. Progress toward goal (progress bar?) 
+		 4. Display cheat food earned; possible UI option: outlined image filling up as the user gets closer to their goal?
+   3. Track user’s activity with the GPS sensor while app is inactive in order to continue tracking steps.
+      1. Calculate calorie burn based off this tracked activity. 
+	  2. Update user’s progress when app is active.
 
 ### Test Plan
-[Waiting for table to be approved]
+| ID | Step                               | ID | Test                                                                                                  |
+|----|------------------------------------|----|-------------------------------------------------------------------------------------------------------|
+| 1  | Establish connection to GPS sensor | 1  | Successfully connected                                                                                |
+| 2  | Launch app                         | 2  | Ensuring that the app executes all launch activities                                                  |
+| 3  | Layout                             | 3  | Ensure that all layout elements are usable and appear as expected                                     |
+| 4  | Design launch screen sequence      | 4  | Ensure all necessary info/splash screens displayed during launch.                                     |
+| 5  | Store profile info                 | 5  | User data successfully stored.                                                                        |
+| 6  | Enter cheat goals                  | 6  | Data successfully entered and stored                                                                  |
+| 7  | Determine target calorie burn      | 7  | Establishes connection to cheat food database and determines target calorie burn based on user input. |
+| 8  | Track progress                     | 8  | Provide correct calculation of calories according to steps walked.                                    |
+| 9  | Display cheat food options         | 9  | Check to see if appropriate cheat goal progress is displayed based on user's progress.                |
 
 ### Activity Diagram
-[Diagram here]
+![Activity Diagram](https://i.ibb.co/10x9pk7/activity-diagram.jpg)
