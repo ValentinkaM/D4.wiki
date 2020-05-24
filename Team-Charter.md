@@ -61,7 +61,7 @@ During meetings, Valentina will take note of established tasks, brainstormed ide
 [waiting to be sure this section's changes have been approved]
 
 ***
-# Document Work Log
+## Document Work Log
 | Section                           | Primary Contributions                  | Secondary Contributions |
 |-----------------------------------|----------------------------------------|-------------------------|
 | 1. Team Purpose                   | Jade, Tammie                           |                         |
