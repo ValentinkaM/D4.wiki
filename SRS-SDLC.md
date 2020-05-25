@@ -43,15 +43,17 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 * Daily Goal Layout/View 
   * User manually input calorie goal balance OR selects cheat food which populates the calorie goal balance 
   * Need a service to retrieve list of cheat foods, based on type, calorie count etc 
-* Calorie Cheat Food Progress Report 
-  * Displays progress of steps / calories burned associated to selected item 
-  * Displays progress of steps / calories burned – if no food selected, show lbs lost? (scope creep) 
-  * Need a Service to get the history stored in datastorage 
 * Background process to record the steps with the GPS sensor  
+#### Technical Requirements
 * Mobile Application Layout built using Kotlin
 * Database for profile data storage and food cheat meta data and image
 * C# /MVC for Web Service 
 * Service stored in Google Cloud? 
+#### Out of Scope
+* Calorie Cheat Food Progress Report 
+  * Displays progress of steps / calories burned associated to selected item 
+  * Displays progress of steps / calories burned – if no food selected, show lbs lost? (scope creep) 
+  * Need a Service to get the history stored in data storage
 
 ### User Stories
 * As a user I want to enter valid information such as weight, age, height, and profile picture so I can store this information.
