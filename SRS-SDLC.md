@@ -32,6 +32,7 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 * Person chooses preferences in the cheat food and is shown options to choose based on calorie burn 
 
 ### Requirements
+#### Product Requirements
 * Main Layout/View:  
   * Guest profile (user name: guest and default image) 
   * Defined profile (User name: from profile and selected/default image) 
