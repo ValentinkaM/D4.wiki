@@ -70,7 +70,6 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 ![Use Case Scenario Diagram](https://i.ibb.co/vjCwLzK/usecase-diagram.jpg)
 
 ### List of Steps
-[Waiting for finalized/approved list]
 1. Launch the app. 
    1. Establish connection to GPS / Accelerometer sensor to run in the background even when app is not in use. 
    2. Interface
