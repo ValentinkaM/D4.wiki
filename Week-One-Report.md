@@ -43,9 +43,9 @@
 ### Activity Summary
 | Hours Worked          | Name      |
 |-----------------------|-----------|
-|                       | Adel      |
+| 13 (10 outside class) | Adel      |
 | 16 (13 outside class) | Jade      |
-|                       | Tammie    |
+| 13 (10 outside class) | Tammie    |
 | 12 (9 outside class)  | Valentina |
 
 ## Problems Encountered
