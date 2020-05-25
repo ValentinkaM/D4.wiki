@@ -8,7 +8,7 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 
 ### Assumptions
 * User has an Android mobile OS that supports mobile GPS sensor.   
-* User mobile device dimensions (height/width of display) is within established supported dimensions.  
+* User mobile device dimensions (width/height of display area) is within established supported dimensions (1440x2960) 
 * Application successfully installed using Google Play 
 * User is authenticated using standard mobile authentication methods 
 * User has completed registration process, including granting any necessary permissions to mobile features like location and agreed to terms of service 
@@ -21,13 +21,13 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 * User selects profile supported image type, height/width dimensions and size (kb not mb) 
 * User inputs valid data, with application doing basic validation, like submitting with no data.  
 * User location is in the United States and supported GPS area 
-* User will input data using imperial measurement units (lbs not killograms) 
+* User will input data using imperial measurement units (lbs. not kilograms) 
 * User inputs the calorie bank goal – application doesn’t try to calculate daily intake or record other food choices for the day. It’s not a daily food log 
 * User selects a food choice, and application displays number of steps needed. 
 * User checks his/her status of cheat food goal of the day  (delete this comment -> We could do notifications if we decide later that we have time and know how to do it) 
 * User can only select one cheat food goal for day – attained or not. 
 * Food cheat list will be pre-selected sampling of various foods like  cake, ice cream etc.  
-* User calorie data, steps and goal persist over time, or reset each day?  
+* User calorie data, steps and goal will reset daily  
 * Food cheat determination will use simple calories burned calculation. (7,000 steps x 0.063 calories per step = 437 calories) This calculation will not consider other factors like elevation or pace running/walking as well as gender 
 * Person chooses preferences in the cheat food and is shown options to choose based on calorie burn 
 
@@ -49,7 +49,7 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
   * Need a Service to get the history stored in datastorage 
 * Background process to record the steps with the GPS sensor  
 * Mobile Application Layout built using Kotlin
-* Mongo DB For profile data storage and food cheat meta data and image
+* Database for profile data storage and food cheat meta data and image
 * C# /MVC for Web Service 
 * Service stored in Google Cloud? 
 
