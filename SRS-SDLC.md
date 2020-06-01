@@ -128,7 +128,30 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 ![Sequence Diagram](https://raw.githubusercontent.com/ValentinkaM/D4/master/WikiResources/SequenceDiagram.jpg)
 
 ### Class Responsibility Collaborator Diagram
-![Class Responsibility Collaborator Diagram]()
+#### User
+| First Name <br>Last Name <br>Birthdate <br>Height <br>Weight <br>ProfileImageNamePath <br>Calculate Age <br>Create/Save Profile Image | CheatFood <br>CalorieProgressReport |
+|-|-|
+
+#### CalorieProgressReport 
+| Day <br>TotalSteps <br>TotalCaloriesBurned <br>Calculate Steps Based on GPS coordinate data <br>Return Daily Report | User <br>Internal API – GPS Sensor <br>External API – Biometric |
+|-|-|
+
+#### CheatFood
+| Name <br>Calories <br>Provide List of Foods + Calories <br>Save Food(s) selected to track against | User |
+|-|-|
+
+#### ReadFromInternalStorage
+| Name <br>Calories <br>Provide List of Foods + Calories <br>Save Food(s) selected to track against | User |
+|-|-|
+
+#### GPSSensorAPI
+| CalculateSteps | User |
+|-|-|
+
+#### BioMetricAPI
+| CalculateSteps | User |
+|-|-|
+
 
 ### Task Object Relationship
 | Object | Functions |
