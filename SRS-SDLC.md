@@ -50,11 +50,22 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 * Database for profile data storage and food cheat meta data and image
 * C# /MVC for Web Service 
 * Service stored in Google Cloud? 
+#### System Requirements
+* System shall present camera option to the user. 
+* System shall let user take picture. 
+* System shall save the user’s photo to local file system.  
+* System shall prompt user to enter information about user’s name, height, weight, age.  
+* System shall save the user’s profile information such as name, height, weight, and age to local file system. 
+* System shall allow user to review profile photo. 
+* System shall allow user to access profile information such as name, height, weight, and age. 
+* System shall make an API call which uses user information to retrieve BMI information.
+* System shall allow to use user’s data in order to obtain an accurate information from the API. 
 #### Out of Scope
 * Calorie Cheat Food Progress Report 
   * Displays progress of steps / calories burned associated to selected item 
   * Displays progress of steps / calories burned – if no food selected, show lbs lost? (scope creep) 
   * Need a Service to get the history stored in data storage
+
 
 ### User Stories
 * As a user I want to enter valid information such as weight, age, height, and profile picture so I can store this information.
@@ -106,3 +117,21 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 
 ### Activity Diagram
 ![Activity Diagram](https://i.ibb.co/10x9pk7/activity-diagram.jpg)
+
+### Class Diagram
+![Class Diagram](https://raw.githubusercontent.com/ValentinkaM/D4/master/WikiResources/ClassDiagram.jpeg)
+
+### Entity Relationship Diagram
+![Entity Relationship Diagram](https://raw.githubusercontent.com/ValentinkaM/D4/master/WikiResources/ERDDiagram.jpeg)
+
+### Sequence Diagram
+![Sequence Diagram](https://raw.githubusercontent.com/ValentinkaM/D4/master/WikiResources/SequenceDiagram.jpg)
+
+### Class Responsibility Collaborator Diagram
+![Class Responsibility Collaborator Diagram]()
+
+### Task Object Relationship
+[table]
+
+### State Diagram
+![State Diagram](https://github.com/ValentinkaM/D4/blob/master/WikiResources/StateDiagram.jpeg)
