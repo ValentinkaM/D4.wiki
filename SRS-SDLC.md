@@ -131,7 +131,13 @@ Team D4 was formed to produce a prototype mobile app within four weeks.  The app
 ![Class Responsibility Collaborator Diagram]()
 
 ### Task Object Relationship
-[table]
+| Object | Functions |
+|-|-|
+| Take Picture | Access camera sensor <br>Take picture <br>Save picture with user’s other local data. |
+| User Data | User profile holds their height, weight, birth date, user name and the profile picture. <br>Save data input by the user to the phone’s local storage, accessing local file system. |
+| Generate BMI Information | Accesses user data <br>Makes API call to access the BMI information. <br>Uses user data to retrieve accurate information from the API |
+| Display Data | User can view a display of the data they input. <br>User can view a display of the data retrieved from the API call. |
+| Calculate Calorie Burn (eventually) | Ideally, the information gathered from BMI API would be used to help user determine target calorie burn. |
 
 ### State Diagram
 ![State Diagram](https://github.com/ValentinkaM/D4/blob/master/WikiResources/StateDiagram.jpeg)
