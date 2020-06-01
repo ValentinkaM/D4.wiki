@@ -39,9 +39,12 @@
 | 6  | TOR                           | 50         | Jade           | 5/26  | 5/31 |
 | 7  | UI Mockups                    | 100        | Jade           | 5/26  | 5/28 |
 | 8  | State Diagram                 | 100        | Adel           | 5/26  | 5/31 |
-| 9  | Research*                     | 50         | All            | 5/26  | 6/6  |
-| 10 | Prototyping*                  | 10         | All            | 5/26  | 6/13 |
-* *These are continually being broken down into several smaller tasks, as depicted on our project board, but the varieties of research and eventual prototyping are still somewhat fluid, so they are not delineated in great detail here. 
+| 9  | Research – Saving User Input | 50 | Tammie | 5/28  | 6/2  |
+| 10 | Research – GPS Sensor | 10 | Tammie | 5/28  | 6/2  |
+| 11 | Research – Camera Sensor | 50 | Adel | 5/28  | 6/2  |
+| 12 | Research – Biometric API | 10 | Jade | 5/28  | 6/2  |
+| 12 | Prototype – Initial Layouts  | 100 | Valentina | 5/28  | 5/30  |
+
 
 ## Team Retrospective
  This week there was another bout of uncertainty as the team ironed out details of the project. The team discovered that we were finding ourselves over-scoped and were trying to find ways to narrow that scope to something more manageable, with the guidance of the instructor. Each team member did an excellent job being flexible with the change of plan and communicative of their needs. The primary point of difficulty was that it was difficult to pick a direction to pursue. 
