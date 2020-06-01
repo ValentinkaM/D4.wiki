@@ -41,7 +41,7 @@
 | 8  | State Diagram                 | 100        | Adel           | 5/26  | 5/31 |
 | 9  | Research*                     | 50         | All            | 5/26  | 6/6  |
 | 10 | Prototyping*                  | 10         | All            | 5/26  | 6/13 |
-* These are continually being broken down into several smaller tasks, as depicted on our project board, but the varieties of research and eventual prototyping are still somewhat fluid, so they are not delineated in great detail here. 
+* *These are continually being broken down into several smaller tasks, as depicted on our project board, but the varieties of research and eventual prototyping are still somewhat fluid, so they are not delineated in great detail here. 
 
 ## Team Retrospective
  This week there was another bout of uncertainty as the team ironed out details of the project. The team discovered that we were finding ourselves over-scoped and were trying to find ways to narrow that scope to something more manageable, with the guidance of the instructor. Each team member did an excellent job being flexible with the change of plan and communicative of their needs. The primary point of difficulty was that it was difficult to pick a direction to pursue. 
