@@ -1,4 +1,4 @@
-# Team D4 | 05/18/2020 - 05/24/2020 
+# Team D4 | 05/26/2020 - 05/31/2020 
 ### Wiki Home: https://github.com/ValentinkaM/D4/wiki 
 > #### Adel Useni, Jade Kelly, Tammie Turpen, Valentina Machalina
 
