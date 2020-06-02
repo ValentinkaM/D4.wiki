@@ -6,7 +6,6 @@
 | Section            | Team Member - Primary |
 |--------------------|-----------------------|
 | Team Leadership    | Valentina (rotating)  |
-| Task Assignments   | Valentina (rotating)  |
 | Communication Plan | Adel                  |
 | Documentation      | Jade                  |
 | Development        | Tammie                |
