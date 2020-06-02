@@ -5,11 +5,10 @@
 ## Staffing
 | Section            | Team Member - Primary |
 |--------------------|-----------------------|
-| Team Purpose       | Tammie                |
 | Team Leadership    | Jade (rotating)       |
-| Task Assignments   | Jade (rotating)       |
 | Communication Plan | Adel                  |
 | Documentation      | Jade                  |
+| Development        | Tammie                |
 | Change Management  | Valentina             |
 
 ## Tasks
