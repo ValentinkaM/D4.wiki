@@ -5,7 +5,7 @@
 ## Staffing
 | Section            | Team Member - Primary |
 |--------------------|-----------------------|
-| Team Leadership    | Valentina (rotating)  |
+| Team Leadership    | Adel (rotating)  |
 | Communication Plan | Adel                  |
 | Documentation      | Jade                  |
 | Development        | Tammie                |
