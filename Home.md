@@ -12,3 +12,4 @@ This is the project wiki for Team D4 in Phil Duncan's class ISIT 322. Its modera
 ### Weekly Reports
 * [Week One](https://github.com/ValentinkaM/D4/wiki/Week-One-Report)
 * [Week Two](https://github.com/ValentinkaM/D4/wiki/Week-Two-Report)
+* [Week Three](https://github.com/ValentinkaM/D4/wiki/Week-Three-Report)
