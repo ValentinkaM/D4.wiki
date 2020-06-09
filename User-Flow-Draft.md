@@ -1,4 +1,4 @@
-!(UX Diagram)[https://raw.githubusercontent.com/ValentinkaM/D4/master/WikiResources/User%20Flow%20Diagram.png]
+![UX Diagram](https://raw.githubusercontent.com/ValentinkaM/D4/master/WikiResources/User%20Flow%20Diagram.png)
 
 ##FIRST ACTIVITY - INPUT DATA 
 1. Tapping this, or just the circle where the profile picture will go, opens up the functionality to take a picture to save as the profile. 
