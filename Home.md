@@ -8,6 +8,7 @@ This is the project wiki for Team D4 in Phil Duncan's class ISIT 322. Its modera
 * [Team Charter](https://github.com/ValentinkaM/D4/wiki/Team-Charter)
 * [SRS / SDLC](https://github.com/ValentinkaM/D4/wiki/SRS-SDLC)
 * [UI Mockups](https://github.com/ValentinkaM/D4/wiki/UI-Mockup-Drafts)
+* [User Flow / UX Document](https://github.com/ValentinkaM/D4/wiki/User-Flow-Draft)
 
 ### Weekly Reports
 * [Week One](https://github.com/ValentinkaM/D4/wiki/Week-One-Report)
