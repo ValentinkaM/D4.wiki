@@ -1,5 +1,5 @@
-# App Name To Be Determined 
-> *[To Be Determined] is an app for health-conscious people who want to monitor their calorie burn based on their daily activity.*
+# CALORIE EXCHANGE | CAL-X 
+> *Calorie Exchange is an app for health-conscious people who want to monitor their calorie burn based on their daily activity.*
 
 ## Scope
 Team D4 was formed to produce a prototype mobile app within four weeks.  The app will be focused on health-conscious people who are monitoring their calorie burn based on their daily activity and want guidance for their 'cheat days’. The user will be able to store their name, height, weight, and age on their profile to better determine their target calorie burn along with creating food cheat goals. The app will monitor and record the user’s steps throughout the day and transform the data collected into calories burned. The user may check the app to view their progress and see the types of food the calories could be equated to, or view progress toward their goal. This allows the user to imagine the calories as a ‘currency that can be used to access treats and other luxury food they might not otherwise allow themselves based on their dietary needs and preferences. 
