@@ -17,10 +17,10 @@
 ### Activity Summary
 | Hours Worked          | Name      |
 |-----------------------|-----------|
-| 15 (12 outside class) | Adel      |
-| 19 (16 outside class) | Jade      |
-| 14 (11 outside class) | Tammie    |
-| 10 (7 outside class)  | Valentina |
+| 18 (14 outside class) | Adel      |
+| 17 (13 outside class) | Jade      |
+| 22 (18 outside class) | Tammie    |
+| 16 (12 outside class) | Valentina |
 
 ## Problems
 | Problem                                                                                                                                                                                                   | Accountability | Cause                                                           | Solution                                                                                                       |
